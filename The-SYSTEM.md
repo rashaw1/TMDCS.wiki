@@ -1,11 +1,17 @@
 All units are given in the 'Basics of Molecular Dynamics' pdf linked to on the main page.
 
 **Variables**
+
 N = the number of particles
+
 T = the temperature
+
 dt = the time step
+
 r_cut = the cutoff distance after which interactions are ignored
+
 box = the length of one side of the cubic box
+
 iter = the current iteration number
 iter_tot = the total number of iterations
 Ek_tot = the total kinetic energy at the current step
