@@ -1,3 +1,7 @@
+*** IMPORTANT NOTE ***
+
+This module has currently been renamed as theforce on branch Robert, due to a conflict with the name of the forces array in system. Whilst the new choice of name is amusing, we should probably resolve this?
+
 
 Subroutines and their variables described individually
 
