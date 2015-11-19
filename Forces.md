@@ -20,7 +20,7 @@ Integer counter
 
 
 
-Variables state(i,j) etc. are currently only in for testing and will be removed when the system can be accessed directly.
+Variables state(i,j) etc. are currently only in for testing and will be removed when the system can be accessed directly. - UPDATE: Done on branch Robert.
 
 ## lennard_jones(i,j,energy)
 Input: Integer i j
@@ -56,6 +56,10 @@ real :: forcecoeff
 
 The Lennard-Jones FORCE between two particles can be expressed as a multiple of their displacement vector. This is that multiple.
 
-## To be done in future
+UPDATE: lennard_jones now updates the forces in the system, and uses the arrays from the system, on branch Robert.
 
-Change lennard_jones to output a force vector, and combine both lennard_jones and distance_calculator to read in variables from the system, rather than having to define them within the subroutine.
+## force(energies)
+energies is an N(N-1)/2 vector of pairwise energies to be outputted to from this function. 
+
+This loops over all unique pairs, calling lennard_jones, which will then update the forces, and give back the energy.
+***
