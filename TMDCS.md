@@ -1,0 +1,1 @@
+This is the main program - currently implemented in a crude form. More to come soon, when IO has been sorted out.
