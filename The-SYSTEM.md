@@ -3,15 +3,25 @@ All units are given in the 'Basics of Molecular Dynamics' pdf linked to on the m
 **Variables**
 
 N = the number of particles
+
 T = the temperature
+
 dt = the time step
+
 r_cut = the cutoff distance after which interactions are ignored
+
 box = the length of one side of the cubic box
+
 iter = the current iteration number
+
 iter_tot = the total number of iterations
+
 Ek_tot = the total kinetic energy at the current step
+
 Ek_tot_prev = " " at the previous step
+
 v_tot = the sum total of the velocities at the current step
+
 v_tot_prev = " " at the previous step
 
 
@@ -40,4 +50,5 @@ set_positions_grid() - sets the particles randomly onto a cubic grid.
 
 
 **TO BE IMPLEMENTED LATER:**
+
 set_positions(from IO) etc.
