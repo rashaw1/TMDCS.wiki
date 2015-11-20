@@ -50,6 +50,14 @@ Cleans up memory, etc (deallocates all allocated arrays)
 set_positions_grid() - sets the particles onto a cubic grid.
 TODO: initialise velocities from T (currently initialised to 0)
 
+**Functions**
+
+calc_avg_vel()
+Returns an array of 3 doubles, with the x, y and z components of the average velocity. This should be (0,0,0).
+
+calc_avg_vel_squared()
+Returns a double of the average square velocity. This should be 3 * temperature in MD units.
+
 
 **TO BE IMPLEMENTED LATER:**
 
