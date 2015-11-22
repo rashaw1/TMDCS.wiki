@@ -1,4 +1,4 @@
-** Subroutines **
+The module for integrating the equations of motion and propagating the motion, using a velocity Verlet scheme.
 
 ## calc_positions() ##
 Calculates the new positions at timestep t + dt, and half-updates the velocities (i.e. to t + dt/2). 
