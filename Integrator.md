@@ -11,11 +11,11 @@ these two are used repeatedly in the algorithm, so calculating them once at the 
 
 The algorithm is
 
--loop over particles
--- loop over cartesian coordinates
---- unpack variables
---- update position as r(t+dt) = rt +vt*dt + dtsq2*ft/m
---- update velocities as v(t+dt2) = vt + dt2*ft/m
+ - loop over particles
+ - loop over cartesian coordinates
+ - unpack variables
+ - update position as r(t+dt) = rt +vt*dt + dtsq2*ft/m
+ - update velocities as v(t+dt2) = vt + dt2*ft/m
 
 
 ## calc_velocities() ##
