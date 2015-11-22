@@ -14,12 +14,12 @@ The algorithm is
  - loop over particles
  - loop over cartesian coordinates
  - unpack variables
- - update position as r(t+dt) = rt +vt*dt + dtsq2*ft/m
- - update velocities as v(t+dt2) = vt + dt2*ft/m
+ - update position as r(t+dt) = rt + vt * dt + dtsq2 * ft / m
+ - update velocities as v(t+dt2) = vt + dt2 * ft / m
 
 
 ## calc_velocities() ##
 
 The same as above, but for the second half-update of the velocities. The variables are unpacked in the same way, and the loop is as above, except the update position/velocities steps are replaced by a single update:
 
-v(t+dt) = v(t+dt2) + dt2*ft/m
+v(t+dt) = v(t+dt2) + dt2 * ft / m
