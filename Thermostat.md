@@ -4,6 +4,6 @@ This will contain the temperature control part of the program. Currently it simp
 
 v_scale is the rescaling factor calculated as follows:
 
-T = <v^2>/3N and so 
-v_scale = sqrt(<3NT/<v^2>_current)
+T = v^2/3N and so 
+v_scale = sqrt(3NT/v^2_current)
 
