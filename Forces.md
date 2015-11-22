@@ -1,6 +1,6 @@
 **Important Note**
 
-This module has currently been renamed as theforce on branch Robert, due to a conflict with the name of the forces array in system. Whilst the new choice of name is amusing, we should probably resolve this?
+This module has currently been renamed as theforce, due to a conflict with the name of the forces array in system. Whilst the new choice of name is amusing, we should probably resolve this?
 
 
 Subroutines and their variables described individually
@@ -15,26 +15,22 @@ Takes a pair of atoms from THE SYSTEM, and calculates the distance between them 
 
 real, dimension(3) :: posi posj
 
-Variables used for the x,y,z positions of the ith and jth atom. Will eventually be read from state(m,n) in THE SYSTEM
+Variables used for the x,y,z positions of the ith and jth atom. Now reads from state(m,n) in THE SYSTEM
 
 
 integer :: k
 
 Integer counter
 
-
-
-Variables state(i,j) etc. are currently only in for testing and will be removed when the system can be accessed directly. - UPDATE: Done on branch Robert.
-
 ## lennard_jones(i,j,energy)
 Input: Integer i j
 Output: Real energy
-(will be extended to output a real 3d vector for force)
+(updates the forces in state in the SYSTEM directly)
 
 ### Variables
 Real :: sigmai, sigmaj, sigma
 
-sigmai and sigmaj [will eventually be read in from the system] are defined, and are used to calculate sigma via an arithmetic mean
+sigmai and sigmaj, read in from params in the SYSTEM, are defined, and are used to calculate sigma via an arithmetic mean
 
 
 Real :: epsili, epsilj, epsil
@@ -59,8 +55,6 @@ Real :: ratio
 real :: forcecoeff
 
 The Lennard-Jones FORCE between two particles can be expressed as a multiple of their displacement vector. This is that multiple.
-
-UPDATE: lennard_jones now updates the forces in the system, and uses the arrays from the system, on branch Robert.
 
 ## force(energies)
 energies is an N(N-1)/2 vector of pairwise energies to be outputted to from this function. 
