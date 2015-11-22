@@ -50,6 +50,8 @@ Cleans up memory, etc (deallocates all allocated arrays)
 set_positions_grid() - sets the particles onto a cubic grid.
 TODO: initialise velocities from T (currently initialised to 0)
 
+(TEMPORARY) print_state() - prints out the xyz coordinates to screen
+
 **Functions**
 
 calc_avg_vel()
