@@ -3,7 +3,8 @@ Welcome to the TMDCS wiki!
 ## Main tasks to be done at the moment: ##
 
 - Input/output to and from files
- -- Including a way of scaling units correctly (relative to Argon?)
+
+* -- Including a way of scaling units correctly (relative to Argon?)
 
 - Improved thermostat
 
