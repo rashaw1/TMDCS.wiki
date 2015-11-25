@@ -6,13 +6,21 @@ All with $name as some varying filename.
 
 This defines the input geometries at t=0. There are two possible formats defined by the first line of the file:
 
-`XYZ
+`
+XYZ
+
 <0 or more blank lines>
+
 Ar
+
 x y z vx vy vz
+
 x y z vx vy vz
+
 ...
+
 x y z vx vy vz
+
 <1 or more blank lines>
 Ne
 x y z vx vy vz
