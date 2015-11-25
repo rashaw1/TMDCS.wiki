@@ -3,8 +3,6 @@
 This module has currently been renamed as theforce, due to a conflict with the name of the forces array in system. Whilst the new choice of name is amusing, we should probably resolve this?
 
 
-TO DO - Change LJ to inlude rcutoff parameter
-
 Subroutines and their variables described individually
 
 ## distance_calculator(i,j,rij) ##
@@ -62,4 +60,6 @@ The Lennard-Jones FORCE between two particles can be expressed as a multiple of 
 energies is an N(N-1)/2 vector of pairwise energies to be outputted to from this function. 
 
 This loops over all unique pairs, calling lennard_jones, which will then update the forces, and give back the energy.
+
+It does not update the forces when the particles are beyond r_cut (as defined in system)
 ***
