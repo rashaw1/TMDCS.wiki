@@ -3,6 +3,8 @@
 This module has currently been renamed as theforce, due to a conflict with the name of the forces array in system. Whilst the new choice of name is amusing, we should probably resolve this?
 
 
+TO DO - Change LJ to inlude rcutoff parameter
+
 Subroutines and their variables described individually
 
 ## distance_calculator(i,j,rij) ##
