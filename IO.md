@@ -54,10 +54,12 @@ This defines the parameters of the force used. For LJ, this is:
 
     <0 or more blank lines>
     Ar
+    mass of atom (in Ar masses)
     sigma (in nm)
     well depth (as e/k_B, in K)
     <0 or more blank lines>
     Ne
+    mass
     sigma
     well depth
     ...
