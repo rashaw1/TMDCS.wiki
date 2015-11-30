@@ -6,7 +6,7 @@ Welcome to the TMDCS wiki!
 
 - Input/output to and from files - mostly done, I think...
 
-- Improved thermostat - two have been added, but possibly more?
+- Get Nose-Hoover to work!
 
 - Calculation of known properties of simple systems, so we can check it works properly.
 
