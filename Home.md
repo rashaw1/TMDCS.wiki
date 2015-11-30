@@ -1,5 +1,7 @@
 Welcome to the TMDCS wiki!
 
+![](http://postimg.org/image/54zolj65r/)
+
 ## Main tasks to be done at the moment: ##
 
 - Input/output to and from files - mostly done, I think...
