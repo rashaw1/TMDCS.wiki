@@ -1,6 +1,6 @@
 Welcome to the TMDCS wiki!
 
-![](http://postimg.org/image/54zolj65r/)
+![](http://giant.gfycat.com/ImmaterialDisfiguredGrub.gif)
 
 ## Main tasks to be done at the moment: ##
 
